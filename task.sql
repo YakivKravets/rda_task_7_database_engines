@@ -32,7 +32,7 @@ CREATE TABLE ProductDescription (
 
 CREATE TABLE Logs (
     ID INT,
-    Timestamp TIME,
+    Timestamp DATETIME,
     Message VARCHAR(100),
     PRIMARY KEY (ID)
 ) ENGINE=BLACKHOLE;
